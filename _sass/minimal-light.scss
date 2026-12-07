@@ -234,7 +234,7 @@ papertitle {
     }
 
     .image.avatar {
-      border-radius: 100%;
+      border-radius: 12px;
     }
 
       .image.avatar:before {
@@ -242,12 +242,12 @@ papertitle {
       }
 
       .image.avatar img {
-        border-radius: 100%;
-        width: 45%;
-        padding: 20px;
-        // border: 1px solid #ddd;
-        // padding: 3px;
-        // box-shadow: 0 -1px 5px 1px rgba(200, 200, 200, 0.3);
+        border-radius: 12px;
+        width: 52%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        margin: 20px;
+        padding: 0;
       }
 
     #header .image.avatar {
@@ -599,9 +599,7 @@ footer {
 
 
    .image.avatar img {
-        border-radius: 100%;
-        width: 117px;
-        padding:20px;
+        width: 135px;
       }
   #head1o2 {
     visibility: hidden;
@@ -655,9 +653,7 @@ footer {
   }
 
   .image.avatar img {
-      border-radius: 100%;
-      width: 95px;
-      padding:20px;
+      width: 110px;
   }
   #head1o2 {
     visibility: hidden;
