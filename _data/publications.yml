@@ -30,7 +30,7 @@ main:
   #   conference: internship report
   #   link: https://arxiv.org/pdf/2408.10114
 
-  - title: "QuERLoc: Towards Next-Generation Localization with Quantum-Enhanced Ranging"
+  - title: "QuERLoc: Toward Next-Generation Localization with Quantum-Enhanced Ranging"
     authors: <strong>Entong He</strong>, Yuxiang Yang, Chenshu Wu
     conference_short: JSAC
     conference: IEEE Journal on Selected Areas in Communications (2026)

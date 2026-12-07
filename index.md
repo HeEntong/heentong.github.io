@@ -10,8 +10,8 @@ During my undergraduate years, I was fortunate to work with Prof. [Daniel Zhuoyu
 
 ## Interests
 
-- <strong class="interest-label">Quantum:</strong> <u>quantum information theory</u>, quantum complexity theory.
-- <strong class="interest-label">Classical:</strong> sensor network localization.
+- <strong class="interest-label">Classical:</strong> Verification of LLM behaviors, sensor network localization.
+- <strong class="interest-label">Quantum:</strong> quantum information theory, quantum complexity theory.
 
 ## News
 
