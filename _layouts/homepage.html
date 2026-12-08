@@ -42,7 +42,10 @@
       <header>
         
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="Portrait of {{ site.title }}" /></a>
+        <figure class="portrait">
+          <span class="image avatar"><img src="{{ site.avatar }}" alt="Portrait of {{ site.title }}" /></span>
+          <figcaption class="photo-credit">Photo: <a href="https://wangjs02.github.io/" rel="noopener">Junshi Wang</a></figcaption>
+        </figure>
         {% endif %}
 
         <h1 class="site-name">{{ site.title }}{% if site.name_zh %}<span class="site-name-zh" lang="zh-Hans">（{{ site.name_zh }}）</span>{% endif %}</h1>
